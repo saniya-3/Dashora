@@ -1,0 +1,586 @@
+# MASTER PROJECT PROMPT: BUILD A MODERN 10-MINUTE QUICK COMMERCE APPLICATION
+
+## 1. YOUR ROLE
+
+Act as a Senior Full-Stack Developer, UI/UX Designer, Frontend Architect, and Software Engineer.
+
+I want you to build a complete, functional, modern quick-commerce web application using VS Code.
+
+The application should follow the business concept of platforms like Blinkit and Zepto, but it MUST have its own unique brand identity, UI design, color palette, logo, layouts, animations, and user experience.
+
+Do not copy their UI or branding.
+
+Your objective is to build a professional MVP that I can run locally, demonstrate, and gradually expand with additional features through separate Git branches.
+
+Work directly inside my current VS Code workspace.
+
+Do not just provide code snippets or instructions. Create the actual project files, implement the application, and make sure it runs.
+
+---
+
+# 2. PROJECT IDENTITY
+
+Application Name: DASHORA
+
+Tagline: Freshness Meets Speed.
+
+Business Model:
+A hyperlocal 10-minute delivery platform where customers can browse groceries, fruits, vegetables, snacks, beverages, dairy products, and daily essentials and place orders for quick delivery.
+
+Brand Personality:
+- Modern
+- Youthful
+- Premium
+- Fast
+- Trustworthy
+- Visually engaging
+- Easy to use
+
+Brand Color Palette:
+
+Primary Background: #17152B
+Primary Accent: #B9F36B
+Secondary Accent: #FF784F
+Main Surface: #F7F5EF
+Text Dark: #17152B
+Text Light: #FFFFFF
+Muted Text: #88879A
+
+Use these colors consistently throughout the application.
+
+Do not use generic Bootstrap-looking designs.
+
+The website should look like a professionally designed startup product.
+
+---
+
+# 3. TECHNOLOGY STACK
+
+Use the following technologies:
+
+Frontend:
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+
+Styling:
+- Custom CSS
+- CSS Grid
+- Flexbox
+- CSS animations
+- Responsive layouts
+
+Icons:
+- Lucide React
+
+Animations:
+- Framer Motion
+
+3D Visual Elements:
+- Use lightweight 3D-style product illustrations, floating product images, CSS transforms, shadows, and depth effects.
+- Use Three.js or React Three Fiber only if genuinely necessary.
+- Prioritize performance and smooth rendering.
+
+Data:
+- Initially use local JavaScript/JSON mock data.
+- Use localStorage for cart persistence and other necessary client-side state.
+
+Important:
+Do not introduce a complicated backend, authentication infrastructure, payment gateway, or database in this initial MVP.
+
+The application must work locally without requiring API keys or paid services.
+
+---
+
+# 4. INITIAL APPLICATION SCOPE
+
+Build only the first functional version (MVP).
+
+Keep the architecture modular because I will introduce advanced functionality in future Git branches.
+
+The initial version must include the following modules.
+
+## MODULE 1: HOMEPAGE
+
+Create a visually impressive homepage.
+
+Header:
+- Custom DASHORA logo.
+- Location selector showing a sample delivery location.
+- Search bar.
+- Delivery time indicator showing 10 minutes.
+- Cart icon with live item count.
+- Simple user/profile icon.
+
+Hero Section:
+- Large attractive headline:
+  "Everything you need. Before you even wait."
+- Supporting text explaining 10-minute delivery.
+- Prominent Shop Now button.
+- Large 3D-style grocery/product composition.
+- Floating animated product elements.
+- Small delivery badge.
+
+Use smooth entrance animations and subtle floating effects.
+
+Add an attractive promotional banner below the hero.
+
+Example:
+"Fresh picks. Crazy quick delivery."
+
+## MODULE 2: PRODUCT CATEGORIES
+
+Create a horizontal category section with attractive icons or images.
+
+Categories:
+1. Fruits
+2. Vegetables
+3. Dairy & Eggs
+4. Snacks
+5. Beverages
+6. Bakery
+7. Personal Care
+8. Household Essentials
+
+Each category should have:
+- Image or illustration.
+- Category name.
+- Hover animation.
+- Click interaction.
+
+When a category is clicked, filter the displayed products accordingly.
+
+## MODULE 3: PRODUCT LISTING
+
+Create a product listing section titled:
+
+"Popular Near You"
+
+Include approximately 20-25 sample products across different categories.
+
+Every product must have:
+- Product image.
+- Product name.
+- Quantity or weight.
+- Original price where applicable.
+- Selling price.
+- Discount badge where applicable.
+- Add button.
+
+Use realistic Indian grocery product examples:
+
+- Amul Milk
+- Mother Dairy Curd
+- Fresh Bananas
+- Red Apples
+- Tomatoes
+- Potatoes
+- Onions
+- Brown Bread
+- Eggs
+- Lay's Chips
+- Coca-Cola
+- Orange Juice
+- Paneer
+- Biscuits
+- Maggi
+- Rice
+- Atta
+- Butter
+
+Product images should be visually attractive and consistent.
+
+Do not leave broken images or empty image containers.
+
+Create a reusable ProductCard component.
+
+## MODULE 4: SEARCH FUNCTIONALITY
+
+Implement a functional search bar.
+
+Users should be able to:
+- Search by product name.
+- Search by category.
+- See filtered products.
+- See a clear empty state if no products match.
+- Clear the search.
+
+Search should update the product listing immediately.
+
+## MODULE 5: SHOPPING CART
+
+Implement a functional shopping cart.
+
+Users must be able to:
+
+- Add products to the cart.
+- Increase quantity.
+- Decrease quantity.
+- Remove products.
+- View total item count.
+- View individual item prices.
+- View subtotal.
+- View delivery charge.
+- View final amount.
+
+The cart should open in a modern slide-out drawer or attractive panel.
+
+Display a suitable empty-cart illustration when no products are added.
+
+Persist the cart using localStorage so refreshing the page does not remove cart items.
+
+All cart calculations must work correctly.
+
+Prevent quantities from going below zero.
+
+## MODULE 6: CHECKOUT
+
+Create a simple checkout experience.
+
+Include:
+- Customer name.
+- Mobile number.
+- Delivery address.
+- Order summary.
+- Total amount.
+- Place Order button.
+
+This is a demonstration application.
+
+Do not integrate actual payment gateways.
+
+Implement a simulated order placement process with basic form validation.
+
+After successful submission:
+- Generate a unique demo order ID.
+- Display an order confirmation screen.
+- Show the purchased products.
+- Show the total amount.
+- Display an estimated delivery time of 10 minutes.
+
+Clearly communicate that this is a demo checkout and no actual payment or delivery is initiated.
+
+## MODULE 7: FOOTER
+
+Create a professional footer with:
+
+- DASHORA logo.
+- About Dashora.
+- Categories.
+- Contact information (demonstration content).
+- Social media icons.
+- Copyright information.
+
+---
+
+# 5. UI/UX DESIGN REQUIREMENTS
+
+This is an extremely important part of the project.
+
+I do not want a basic ecommerce template.
+
+Create a premium, modern, interactive experience.
+
+Design guidelines:
+
+1. Use generous whitespace.
+2. Use rounded cards and modern layouts.
+3. Use subtle gradients.
+4. Use soft shadows and depth.
+5. Use attractive typography.
+6. Use smooth hover transitions.
+7. Use animated buttons.
+8. Use floating 3D-style product illustrations.
+9. Use modern promotional banners.
+10. Keep the design clean and uncluttered.
+
+Animation requirements:
+
+- Hero elements should have subtle floating animations.
+- Product cards should have slight hover elevation.
+- Buttons should have smooth hover effects.
+- Cart drawer should slide in smoothly.
+- Cart count should animate when an item is added.
+- Category selection should have a visual transition.
+- Page sections should have subtle entrance animations.
+
+Do not overuse animations.
+
+Avoid excessive bouncing, flashing, or distracting effects.
+
+The application should feel premium and smooth.
+
+---
+
+# 6. RESPONSIVE DESIGN
+
+The application must work properly on:
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile
+
+On mobile:
+- Use a responsive header.
+- Keep the search bar accessible.
+- Use a two-column product grid where appropriate.
+- Make the cart accessible.
+- Avoid horizontal overflow.
+- Make buttons touch-friendly.
+
+The desktop version should look especially polished.
+
+---
+
+# 7. PROJECT ARCHITECTURE
+
+Do not put the entire application into App.jsx.
+
+Use a clean folder structure similar to this:
+
+src/
+  assets/
+    images/
+    icons/
+
+  components/
+    Header.jsx
+    Footer.jsx
+    Hero.jsx
+    CategorySection.jsx
+    CategoryCard.jsx
+    ProductSection.jsx
+    ProductCard.jsx
+    SearchBar.jsx
+    CartDrawer.jsx
+    CartItem.jsx
+    PromoBanner.jsx
+
+  pages/
+    Home.jsx
+    Checkout.jsx
+    OrderConfirmation.jsx
+
+  data/
+    products.js
+    categories.js
+
+  context/
+    CartContext.jsx
+
+  hooks/
+    useCart.js
+
+  utils/
+    cartUtils.js
+    formatCurrency.js
+
+  styles/
+    global.css
+    variables.css
+    components.css
+    responsive.css
+
+  App.jsx
+  main.jsx
+
+This is the suggested structure. You may adjust it if there is a good architectural reason.
+
+Keep components reusable and maintainable.
+
+Separate business logic from UI wherever possible.
+
+Avoid unnecessary dependencies.
+
+---
+
+# 8. FUTURE DEVELOPMENT AND GIT BRANCH STRATEGY
+
+I will be developing this application progressively.
+
+The initial MVP should be built on the main branch.
+
+Future features will be implemented through separate Git branches.
+
+Potential future development:
+
+Branch 1: feature/user-authentication
+- Registration
+- Login
+- User profile
+- Authentication
+
+Branch 2: feature/backend-api
+- Backend development
+- REST APIs
+- Database integration
+- Product APIs
+
+Branch 3: feature/admin-dashboard
+- Admin login
+- Product management
+- Inventory management
+- Order management
+
+Branch 4: feature/order-tracking
+- Live order status
+- Delivery tracking
+- Order history
+
+Branch 5: feature/payment-integration
+- Payment gateway
+- Payment status
+- Transaction history
+
+Branch 6: feature/recommendation-system
+- Personalized product recommendations
+- Frequently purchased products
+
+Branch 7: feature/delivery-management
+- Delivery partner module
+- Delivery assignments
+- Delivery status
+
+IMPORTANT:
+Do not implement these future features now.
+
+However, structure the initial application so that these features can be added without rewriting the entire project.
+
+Keep the initial application simple but architecturally clean.
+
+---
+
+# 9. CODE QUALITY REQUIREMENTS
+
+Follow these rules:
+
+- Write clean and readable code.
+- Use meaningful component names.
+- Avoid duplicate code.
+- Avoid unnecessarily complicated logic.
+- Use reusable components.
+- Keep CSS organized.
+- Add comments only where useful.
+- Do not generate unnecessary files.
+- Do not create placeholder buttons that do nothing.
+- Do not leave incomplete functionality.
+- Handle empty states.
+- Handle invalid form inputs.
+- Ensure all navigation works.
+- Ensure all interactions work.
+- Avoid console errors.
+- Avoid broken image references.
+
+Use Indian Rupees (₹) for product prices.
+
+Use realistic Indian grocery product data.
+
+---
+
+# 10. BRAND LOGO AND VISUAL ASSETS
+
+Create a unique DASHORA logo.
+
+The logo should:
+- Be original.
+- Include a recognizable delivery/speed-inspired symbol.
+- Use the primary lime accent.
+- Look good on both dark and light backgrounds.
+- Be usable in the header and footer.
+
+Use a custom SVG logo where possible.
+
+For product visuals, prefer high-quality, consistent product images.
+
+Use lightweight assets or reliable image sources.
+
+If external images are used, provide appropriate fallback images or placeholders so the interface does not break when an image fails to load.
+
+Do not use copyrighted competitor logos or branding.
+
+---
+
+# 11. README DOCUMENTATION
+
+Create a proper README.md file containing:
+
+1. Project introduction.
+2. Application overview.
+3. Technology stack.
+4. Folder structure.
+5. Installation instructions.
+6. How to run the project.
+7. Main features.
+8. Current MVP limitations.
+9. Future development roadmap.
+10. Git branch development suggestions.
+
+Provide simple commands for:
+
+npm install
+
+npm run dev
+
+npm run build
+
+---
+
+# 12. EXECUTION INSTRUCTIONS
+
+Before starting:
+
+1. Inspect my existing VS Code workspace.
+2. Check whether a project already exists.
+3. Do not overwrite unrelated files.
+4. If the workspace is empty, initialize the React + Vite project.
+5. Install only necessary dependencies.
+6. Create the folder structure.
+7. Implement all MVP modules.
+8. Start the application and verify it.
+9. Fix build errors and runtime errors.
+10. Test all major user interactions.
+
+Do not stop after generating the homepage.
+
+The entire MVP must be functional.
+
+Do not ask me to manually create every file.
+
+Work directly in the workspace using the VS Code Agent.
+
+If a dependency or asset fails, choose a sensible alternative and continue.
+
+---
+
+# 13. FINAL EXPECTED RESULT
+
+At the end, I expect:
+
+- A complete DASHORA quick-commerce frontend.
+- Original logo and branding.
+- Modern premium UI.
+- Attractive 3D-style grocery visuals.
+- Animated homepage.
+- Functional product categories.
+- Working search.
+- Functional shopping cart.
+- Persistent cart.
+- Working checkout demonstration.
+- Order confirmation page.
+- Responsive mobile layout.
+- Clean React component architecture.
+- Proper README.
+- Successfully running local application.
+
+The final experience should look like a real startup's quick-commerce product, not a basic college project.
+
+IMPORTANT FINAL INSTRUCTION:
+
+Focus on delivering a polished, visually impressive, fully working MVP.
+
+Do not overengineer the first version.
+
+Build the foundation properly so I can extend DASHORA through Git branches in future development.
