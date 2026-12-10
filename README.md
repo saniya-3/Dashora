@@ -26,6 +26,7 @@ Open the local URL printed by Vite. Create a production build with `npm run buil
 - 24 local mock products with Indian Rupee prices and real Unsplash product photography
 - Add, increment, decrement, and remove cart items; cart persists across reloads
 - Checkout form validation, free delivery over ₹299, and simulated order confirmation
+- Local demo account registration and sign-in, persistent session, and editable profile
 - Responsive home, checkout, and order confirmation pages
 
 ## Project structure
@@ -33,9 +34,10 @@ Open the local URL printed by Vite. Create a production build with `npm run buil
 ```text
 src/
   components/   Shared header, footer, product card, and brand mark
-  context/      Persistent cart state
+  context/      Persistent cart and local demo auth state
   data/         Local categories and products
-  pages/        Home, checkout, and order confirmation
+  pages/        Home, auth, profile, checkout, and order confirmation
+  services/     Browser-local account and session operations
   App.jsx       Application routes
   main.jsx      React entry point
   styles.css    Global and responsive styles
@@ -43,11 +45,13 @@ src/
 
 ## MVP limitations
 
-Products and prices are sample data. Images and Google Fonts are served by external providers and require internet access. Checkout is a local demonstration only: it does not collect payment or create a real delivery. Location and profile controls are presentational and do not provide account or address lookup.
+Products and prices are sample data. Images and Google Fonts are served by external providers and require internet access. Checkout is a local demonstration only: it does not collect payment or create a real delivery. Location selection is presentational and does not provide address lookup.
+
+Authentication on the `usersuth` branch is for local demonstration only. Account records and sessions live in this browser's localStorage; passwords are PBKDF2-SHA-256 hashed, not stored as plaintext. This is not a production authentication system: local browser data is not protected from someone with access to the device or browser, and there is no server-side identity verification, email confirmation, password reset, or cross-device sign-in. Use sample details and never reuse a real password.
 
 ## Roadmap ideas
 
-Authentication, backend product and order APIs, admin/inventory tools, delivery tracking, payments, recommendations, and delivery-partner workflows are intentionally out of scope for V1.
+Backend-managed authentication, account recovery, email verification, backend product and order APIs, admin/inventory tools, delivery tracking, payments, recommendations, and delivery-partner workflows are intentionally out of scope for this demo.
 
 ## Suggested branch strategy
 

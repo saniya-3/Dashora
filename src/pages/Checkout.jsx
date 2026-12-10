@@ -1,10 +1,11 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { ArrowLeft, ArrowRight, Check, Clock3, Minus, Plus, ShoppingBag, Trash2 } from 'lucide-react'
 import { Link, useNavigate } from 'react-router-dom'
 import Footer from '../components/Footer.jsx'
 import Logo from '../components/Logo.jsx'
 import Photo from '../components/Photo.jsx'
 import { useCart } from '../context/CartContext.jsx'
+import { useAuth } from '../context/AuthContext.jsx'
 
 const DELIVERY_CHARGE = 25
 const FREE_DELIVERY_AT = 299
@@ -12,8 +13,17 @@ const FREE_DELIVERY_AT = 299
 export default function Checkout() {
   const cart = useCart()
   const navigate = useNavigate()
-  const [form, setForm] = useState({ name: '', phone: '', address: '' })
+  const { user } = useAuth()
+  const [form, setForm] = useState({ name: user?.name || '', phone: user?.phone || '', address: user?.address || '' })
   const [errors, setErrors] = useState({})
+
+  useEffect(() => {
+    if (user) setForm((current) => ({
+      name: current.name || user.name,
+      phone: current.phone || user.phone,
+      address: current.address || user.address,
+    }))
+  }, [user])
 
   const delivery = cart.items.length === 0 || cart.subtotal >= FREE_DELIVERY_AT ? 0 : DELIVERY_CHARGE
   const total = cart.subtotal + delivery
