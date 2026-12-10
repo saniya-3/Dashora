@@ -20,7 +20,7 @@ export default function ProductCard({ product, index = 0 }) {
             <button type="button" onClick={() => change(product.id, 1)} aria-label={`Add one ${product.name}`}>+</button>
           </div>
         ) : (
-          <button type="button" className="add-button" onClick={() => add(product)} aria-label={`Add ${product.name} to cart`}><Plus size={19} /> Add</button>
+          <button type="button" className="add-button" onClick={() => add(product)} disabled={product.stock === 0} aria-label={product.stock === 0 ? `${product.name} is out of stock` : `Add ${product.name} to cart`}>{product.stock === 0 ? 'Sold out' : <><Plus size={19} /> Add</>}</button>
         )}
       </div>
       <div className="product-copy">

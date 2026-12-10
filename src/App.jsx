@@ -4,6 +4,7 @@ import Checkout from './pages/Checkout.jsx'
 import OrderConfirmation from './pages/OrderConfirmation.jsx'
 import Auth from './pages/Auth.jsx'
 import Profile from './pages/Profile.jsx'
+import AdminDashboard from './pages/AdminDashboard.jsx'
 import { useAuth } from './context/AuthContext.jsx'
 
 function ProfileRoute() {
@@ -20,6 +21,7 @@ export default function App() {
       <Route path="/order-confirmation" element={<OrderConfirmation />} />
       <Route path="/auth" element={<Auth />} />
       <Route path="/profile" element={<ProfileRoute />} />
+      <Route path="/admin" element={<AdminDashboard />} />
       <Route path="*" element={<Home />} />
     </Routes>
   )
